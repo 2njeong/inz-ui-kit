@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { PopUp, StandardButton } from "inz-ui";
+import { PopUp, StandardButton } from "inz-ui-kit";
 import Section from "../shared/Section";
 import DemoBox from "../shared/DemoBox";
 import CodeBlock from "../shared/CodeBlock";
@@ -44,7 +44,7 @@ const PopUpDemo = () => {
         onClose={() => setIsOpen(false)}
       />
 
-      <CodeBlock code={`import { PopUp } from "inz-ui";
+      <CodeBlock code={`import { PopUp } from "inz-ui-kit";
 
 <PopUp
   isOpen={isOpen}

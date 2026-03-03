@@ -1,4 +1,4 @@
-import { Label, HelpText, InvalidText, WordCounter, Input } from "inz-ui";
+import { Label, HelpText, InvalidText, WordCounter, Input } from "inz-ui-kit";
 import { useState } from "react";
 import Section from "../shared/Section";
 import DemoBox from "../shared/DemoBox";
@@ -45,7 +45,7 @@ const TextComponentsDemo = () => {
         </div>
       </DemoBox>
 
-      <CodeBlock code={`import { Label, HelpText, InvalidText, WordCounter } from "inz-ui";
+      <CodeBlock code={`import { Label, HelpText, InvalidText, WordCounter } from "inz-ui-kit";
 
 <Label labelText="이메일" showAsterisk>
   <Input value={value} onChange={handleChange} />

@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { Input } from "inz-ui";
+import { Input } from "inz-ui-kit";
 
 interface TypoStyle {
     className: string;

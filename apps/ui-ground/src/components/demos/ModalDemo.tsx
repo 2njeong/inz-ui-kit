@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { Modal, StandardButton } from "inz-ui";
+import { Modal, StandardButton } from "inz-ui-kit";
 import Section from "../shared/Section";
 import DemoBox from "../shared/DemoBox";
 import CodeBlock from "../shared/CodeBlock";
@@ -50,7 +50,7 @@ const ModalDemo = () => {
         </div>
       </Modal>
 
-      <CodeBlock code={`import { Modal } from "inz-ui";
+      <CodeBlock code={`import { Modal } from "inz-ui-kit";
 
 const [isOpen, setIsOpen] = useState(false);
 

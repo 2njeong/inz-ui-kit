@@ -1,6 +1,6 @@
-# inz-ui
+# inz-ui-kit
 
-inz-ui Design System UI Library
+inz-ui-kit Design System UI Library
 
 > Tree-shaking을 지원하는 React 컴포넌트 라이브러리
 
@@ -9,7 +9,7 @@ inz-ui Design System UI Library
 ### 1. 패키지 설치
 
 ```bash
-npm install inz-ui
+npm install inz-ui-kit
 ```
 
 ### 2. Tailwind CSS 설정 (필수)
@@ -20,8 +20,8 @@ npm install inz-ui
 
 ```tsx
 // 전체 import
-import { Badge, Alert, Button } from "inz-ui";
-import "inz-ui/styles";
+import { Badge, Alert, Button } from "inz-ui-kit";
+import "inz-ui-kit/styles";
 
 // Tree-shaking을 통해 필요한 컴포넌트만 번들에 포함됩니다!
 function App() {
@@ -29,7 +29,7 @@ function App() {
 }
 ```
 
-**⚠️ 주의**: `import "inz-ui/styles"`를 사용하기 전에, 반드시 CSS 파일에 `@source "./node_modules/inz-ui/src"`를 추가해야 합니다. 자세한 내용은 아래 "Tailwind CSS v4 설정 예시" 섹션을 참고하세요.
+**⚠️ 주의**: `import "inz-ui-kit/styles"`를 사용하기 전에, 반드시 CSS 파일에 `@source "./node_modules/inz-ui-kit/src"`를 추가해야 합니다. 자세한 내용은 아래 "Tailwind CSS v4 설정 예시" 섹션을 참고하세요.
 
 ## 📋 요구사항
 
@@ -60,16 +60,16 @@ function App() {
    하지만 명시적으로 지정하는 것도 좋은 방법입니다. */
 /* @source "./src"; */
 
-/* 3. ⚠️ 필수: inz-ui 라이브러리 소스 스캔 */
+/* 3. ⚠️ 필수: inz-ui-kit 라이브러리 소스 스캔 */
 /* node_modules는 기본적으로 스캔에서 제외되므로, 
    라이브러리 경로를 명시적으로 지정해야 합니다.
    이 경로가 없으면 라이브러리 컴포넌트의 스타일이 적용되지 않습니다! */
-@source "./node_modules/inz-ui/src";
+@source "./node_modules/inz-ui-kit/src";
 
 /* 4. 디자인 토큰 / 폰트 / 타이포그래피 CSS */
 /* 라이브러리 내부에는 @import "tailwindcss"가 없으므로, 
    위에서 이미 import한 Tailwind를 사용합니다 */
-@import "inz-ui/styles";
+@import "inz-ui-kit/styles";
 ```
 
 **Vite 설정 예시** (필요한 경우):
@@ -98,8 +98,8 @@ A: 충돌하지 않습니다. 여러 `@source`를 지정하면 모든 경로를 
 
 **문제 해결**:
 
-- 스타일이 적용되지 않는 경우, `@source "./node_modules/inz-ui/src"`가 CSS 파일에 포함되어 있는지, 경로가 정확한지 확인하세요.
-- `node_modules/inz-ui/src` 폴더가 존재하는지 확인하세요.
+- 스타일이 적용되지 않는 경우, `@source "./node_modules/inz-ui-kit/src"`가 CSS 파일에 포함되어 있는지, 경로가 정확한지 확인하세요.
+- `node_modules/inz-ui-kit/src` 폴더가 존재하는지 확인하세요.
 - Tailwind CSS 버전이 4.1 이상인지 확인하세요.
 - 앱에서 직접 사용하는 Tailwind 클래스가 적용되지 않는 경우, `@source "./src"`가 포함되어 있는지 확인하세요.
 
@@ -110,7 +110,7 @@ A: 충돌하지 않습니다. 여러 `@source`를 지정하면 모든 경로를 
 이 레포지토리는 **Monorepo 구조**로 구성되어 있습니다.
 
 ```
-inz-ui/
+inz-ui-kit/
 ├── packages/
 │   └── library/               ← 라이브러리 소스 코드
 │       ├── src/
@@ -118,7 +118,7 @@ inz-ui/
 │       │   ├── icons/
 │       │   ├── styles/
 │       │   └── main.ts        ← 진입점
-│       ├── package.json       ← inz-ui
+│       ├── package.json       ← inz-ui-kit
 │       ├── vite.config.js     ← 빌드 설정
 │       └── dist/              ← 빌드 결과물 (.gitignore)
 │
@@ -150,8 +150,8 @@ inz-ui/
 
 ```bash
 # 저장소 클론
-git clone https://github.com/2njeong/inz-ui.git
-cd inz-ui
+git clone https://github.com/2njeong/inz-ui-kit.git
+cd inz-ui-kit
 
 # develop 브랜치로 전환 (개발용)
 git checkout develop
@@ -352,10 +352,10 @@ ls -la dist/
 
 ```tsx
 // Badge만 import → Badge 코드만 번들에 포함!
-import { Badge } from "inz-ui";
+import { Badge } from "inz-ui-kit";
 
 // 여러 컴포넌트 import → 해당 컴포넌트들만 번들에 포함
-import { Badge, Alert, Button } from "inz-ui";
+import { Badge, Alert, Button } from "inz-ui-kit";
 ```
 
 ### 주의사항

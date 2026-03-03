@@ -1,15 +1,15 @@
 ---
-description: inz-ui - inz-ui Design System
+description: inz-ui-kit - inz-ui-kit Design System
 alwaysApply: true
 applyTo: "**"
 version: 2.0.8
 ---
 
-# inz-ui
+# inz-ui-kit
 
-React component library for inz-ui products, built with TypeScript and Tailwind CSS 4.
+React component library for inz-ui-kit products, built with TypeScript and Tailwind CSS 4.
 
-- Repository: https://github.com/2njeong/inz-ui
+- Repository: https://github.com/2njeong/inz-ui-kit
 - Registry: npm (registry.npmjs.org)
 
 ## Installation
@@ -17,24 +17,24 @@ React component library for inz-ui products, built with TypeScript and Tailwind 
 Requirements: React 19.1+, Tailwind CSS 4.1+
 
 ```bash
-npm install inz-ui
+npm install inz-ui-kit
 ```
 
 CSS configuration (in your main CSS file):
 ```css
 @import "tailwindcss";
-@source "./node_modules/inz-ui/src";
-@import "inz-ui/styles";
+@source "./node_modules/inz-ui-kit/src";
+@import "inz-ui-kit/styles";
 ```
 
-> Note: `inz-ui/styles` includes reset.css (Tailwind preflight fallback), font, colors, z-index, and typography styles.
+> Note: `inz-ui-kit/styles` includes reset.css (Tailwind preflight fallback), font, colors, z-index, and typography styles.
 
 ## Usage
 
 ```tsx
-import { StandardButton, Input, Modal } from "inz-ui";
-import { SearchIcon } from "inz-ui/icons";
-import { cn } from "inz-ui/utils/cn";
+import { StandardButton, Input, Modal } from "inz-ui-kit";
+import { SearchIcon } from "inz-ui-kit/icons";
+import { cn } from "inz-ui-kit/utils/cn";
 ```
 
 ### Key rules
@@ -541,7 +541,7 @@ Toggle 스위치 컴포넌트
 111 SVG icons available as React components.
 
 ```tsx
-import { SearchIcon, CloseIcon, CaretDownIcon } from "inz-ui/icons";
+import { SearchIcon, CloseIcon, CaretDownIcon } from "inz-ui-kit/icons";
 
 <SearchIcon size={24} color="var(--color-inz-text-body)" />
 ```
@@ -583,7 +583,7 @@ Full typography definitions: `src/styles/typography.css`
 Conditional class merging using clsx + tailwind-merge.
 
 ```tsx
-import { cn } from "inz-ui/utils/cn";
+import { cn } from "inz-ui-kit/utils/cn";
 
 <div className={cn("base", isActive && "active")} />
 ```

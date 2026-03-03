@@ -1,5 +1,5 @@
 import { useState, useRef, useEffect } from "react";
-import { AutoCompleteCompounds } from "inz-ui";
+import { AutoCompleteCompounds } from "inz-ui-kit";
 import Section from "../shared/Section";
 import DemoBox from "../shared/DemoBox";
 import CodeBlock from "../shared/CodeBlock";
@@ -173,7 +173,7 @@ const AutoCompleteDemo = () => {
         </div>
       </DemoBox>
 
-      <CodeBlock code={`import { AutoCompleteCompounds } from "inz-ui";
+      <CodeBlock code={`import { AutoCompleteCompounds } from "inz-ui-kit";
 
 <AutoCompleteCompounds.Root ref={rootRef}>
   <AutoCompleteCompounds.Input

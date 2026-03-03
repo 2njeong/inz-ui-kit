@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { CheckBox } from "inz-ui";
+import { CheckBox } from "inz-ui-kit";
 import Section from "../shared/Section";
 import DemoBox from "../shared/DemoBox";
 import CodeBlock from "../shared/CodeBlock";
@@ -41,7 +41,7 @@ const CheckBoxDemo = () => {
           <CheckBox label="Size SM" size="sm" checked={checked1} onChange={(e) => setChecked1(e.target.checked)} />
         </div>
       </DemoBox>
-      <CodeBlock code={`import { CheckBox } from "inz-ui";
+      <CodeBlock code={`import { CheckBox } from "inz-ui-kit";
 
 const [checked, setChecked] = useState(false);
 

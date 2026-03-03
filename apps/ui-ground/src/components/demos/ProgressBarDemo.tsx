@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { ProgressBar } from "inz-ui";
+import { ProgressBar } from "inz-ui-kit";
 import Section from "../shared/Section";
 import DemoBox from "../shared/DemoBox";
 import CodeBlock from "../shared/CodeBlock";
@@ -34,7 +34,7 @@ const ProgressBarDemo = () => {
           <ProgressBar value={100} max={100} showPercentage subText="완료!" />
         </div>
       </DemoBox>
-      <CodeBlock code={`import { ProgressBar } from "inz-ui";
+      <CodeBlock code={`import { ProgressBar } from "inz-ui-kit";
 
 <ProgressBar
   value={65}

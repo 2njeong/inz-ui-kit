@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { Radio } from "inz-ui";
+import { Radio } from "inz-ui-kit";
 import Section from "../shared/Section";
 import DemoBox from "../shared/DemoBox";
 import CodeBlock from "../shared/CodeBlock";
@@ -47,7 +47,7 @@ const RadioDemo = () => {
           <Radio label="Size SM" value="sm" size="sm" checked={true} onChange={() => {}} />
         </div>
       </DemoBox>
-      <CodeBlock code={`import { Radio } from "inz-ui";
+      <CodeBlock code={`import { Radio } from "inz-ui-kit";
 
 const [selected, setSelected] = useState("option1");
 

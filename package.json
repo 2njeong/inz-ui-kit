@@ -1,19 +1,19 @@
 {
-  "name": "inz-ui-workspace",
+  "name": "inz-ui-kit-workspace",
   "version": "0.0.1",
-  "description": "inz-ui 라이브러리와 프리뷰 페이지",
+  "description": "inz-ui-kit 라이브러리와 프리뷰 페이지",
   "private": true,
   "main": "index.js",
   "scripts": {
     "dev": "pnpm --filter ui-ground dev",
-    "build": "pnpm --filter inz-ui build",
-    "test": "pnpm --filter inz-ui test",
-    "test:watch": "pnpm --filter inz-ui test:watch",
-    "lint": "pnpm --filter inz-ui lint",
-    "type-check": "pnpm --filter inz-ui type-check",
+    "build": "pnpm --filter inz-ui-kit build",
+    "test": "pnpm --filter inz-ui-kit test",
+    "test:watch": "pnpm --filter inz-ui-kit test:watch",
+    "lint": "pnpm --filter inz-ui-kit lint",
+    "type-check": "pnpm --filter inz-ui-kit type-check",
     "extract-props": "tsx scripts/extract-props.ts"
   },
-  "author": "inz-ui",
+  "author": "inz-ui-kit",
   "license": "MIT",
   "packageManager": "pnpm@10.5.2+sha512.da9dc28cd3ff40d0592188235ab25d3202add8a207afbedc682220e4a0029ffbff4562102b9e6e46b4e3f9e8bd53e6d05de48544b0c57d4b0179e22c76d1199b",
   "devDependencies": {

@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { Dropdown, DropdownSearch } from "inz-ui";
+import { Dropdown, DropdownSearch } from "inz-ui-kit";
 import Section from "../shared/Section";
 import DemoBox from "../shared/DemoBox";
 import CodeBlock from "../shared/CodeBlock";
@@ -78,7 +78,7 @@ const DropdownDemo = () => {
           />
         </div>
       </DemoBox>
-      <CodeBlock code={`import { Dropdown } from "inz-ui";
+      <CodeBlock code={`import { Dropdown } from "inz-ui-kit";
 
 const options = [
   { id: "1", name: "옵션 1", value: "1" },
@@ -133,7 +133,7 @@ const options = [
           />
         </div>
       </DemoBox>
-      <CodeBlock code={`import { DropdownSearch } from "inz-ui";
+      <CodeBlock code={`import { DropdownSearch } from "inz-ui-kit";
 
 <DropdownSearch
   labelText="병원 선택"
@@ -173,7 +173,7 @@ const options = [
       <p className="body3 text-inz-text-subbody mb-4">
         고급 커스터마이징이 필요한 경우 compound 패턴을 사용할 수 있습니다. Root, Input, Dropdown, SearchInput, Details, Option, Empty, Loading, Fallback, Highlight 서브 컴포넌트로 구성됩니다.
       </p>
-      <CodeBlock code={`import { DropdownSearchCompounds } from "inz-ui";
+      <CodeBlock code={`import { DropdownSearchCompounds } from "inz-ui-kit";
 
 const [isOpen, setIsOpen] = useState(false);
 const [search, setSearch] = useState("");

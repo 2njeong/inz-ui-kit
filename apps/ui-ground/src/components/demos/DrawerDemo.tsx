@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { Drawer, StandardButton } from "inz-ui";
+import { Drawer, StandardButton } from "inz-ui-kit";
 import Section from "../shared/Section";
 import DemoBox from "../shared/DemoBox";
 import CodeBlock from "../shared/CodeBlock";
@@ -64,7 +64,7 @@ const DrawerDemo = () => {
         </div>
       </Drawer>
 
-      <CodeBlock code={`import { Drawer } from "inz-ui";
+      <CodeBlock code={`import { Drawer } from "inz-ui-kit";
 
 const [isOpen, setIsOpen] = useState(false);
 

@@ -21,7 +21,7 @@ const App = () => {
       <header className="sticky top-0 z-50 border-b border-inz-line-container bg-white shadow-sm">
         <div className="mx-auto flex items-center gap-8 px-6 py-3">
           <h1 className="title1 text-inz-text-title whitespace-nowrap">
-            inz-ui
+            inz-ui-kit
           </h1>
           <nav className="flex gap-1">
             {tabs.map((tab) => (

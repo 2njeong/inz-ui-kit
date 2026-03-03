@@ -10,7 +10,7 @@
     "preview": "vite preview"
   },
   "dependencies": {
-    "inz-ui": "workspace:*",
+    "inz-ui-kit": "workspace:*",
     "@tailwindcss/vite": "^4.1.13",
     "prism-react-renderer": "^2.4.1",
     "react": "^19.1.1",

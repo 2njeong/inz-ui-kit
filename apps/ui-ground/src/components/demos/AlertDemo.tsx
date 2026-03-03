@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { Alert, StandardButton } from "inz-ui";
+import { Alert, StandardButton } from "inz-ui-kit";
 import Section from "../shared/Section";
 import DemoBox from "../shared/DemoBox";
 import CodeBlock from "../shared/CodeBlock";
@@ -69,7 +69,7 @@ const AlertDemo = () => {
         onClose={() => setCompleteOpen(false)}
       />
 
-      <CodeBlock code={`import { Alert } from "inz-ui";
+      <CodeBlock code={`import { Alert } from "inz-ui-kit";
 
 const [isOpen, setIsOpen] = useState(false);
 

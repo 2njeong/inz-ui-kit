@@ -1,4 +1,4 @@
-import { Indicator } from "inz-ui";
+import { Indicator } from "inz-ui-kit";
 import Section from "../shared/Section";
 import DemoBox from "../shared/DemoBox";
 import CodeBlock from "../shared/CodeBlock";
@@ -33,7 +33,7 @@ const IndicatorDemo = () => {
           </div>
         </div>
       </DemoBox>
-      <CodeBlock code={`import { Indicator } from "inz-ui";
+      <CodeBlock code={`import { Indicator } from "inz-ui-kit";
 
 <Indicator size={24} />`} />
     </Section>

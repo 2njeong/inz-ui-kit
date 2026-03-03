@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { CheckIcon } from "inz-ui";
+import { CheckIcon } from "inz-ui-kit";
 import { hexToOklch } from "../../utils/color";
 
 interface ColorSwatch {

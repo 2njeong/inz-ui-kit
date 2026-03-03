@@ -1,4 +1,4 @@
-import { Table } from "inz-ui";
+import { Table } from "inz-ui-kit";
 import Section from "../shared/Section";
 import DemoBox from "../shared/DemoBox";
 import CodeBlock from "../shared/CodeBlock";
@@ -56,7 +56,7 @@ const TableDemo = () => {
         />
       </DemoBox>
 
-      <CodeBlock code={`import { Table } from "inz-ui";
+      <CodeBlock code={`import { Table } from "inz-ui-kit";
 
 const columns = [
   { key: "id", label: "ID", render: (row) => row.id },

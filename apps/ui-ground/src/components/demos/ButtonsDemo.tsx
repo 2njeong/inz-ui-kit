@@ -7,7 +7,7 @@ import {
   EditIcon,
   DeleteIcon,
   PlusIcon,
-} from "inz-ui";
+} from "inz-ui-kit";
 import Section from "../shared/Section";
 import DemoBox from "../shared/DemoBox";
 import CodeBlock from "../shared/CodeBlock";
@@ -73,7 +73,7 @@ const ButtonsDemo = () => {
           </div>
         </div>
       </DemoBox>
-      <CodeBlock code={`import { StandardButton, PlusIcon } from "inz-ui";
+      <CodeBlock code={`import { StandardButton, PlusIcon } from "inz-ui-kit";
 
 <StandardButton variant="primary" size="md" onClick={handleClick}>
   Primary
@@ -97,7 +97,7 @@ const ButtonsDemo = () => {
           <DetailButton variant="secondary" size="sm" onClick={() => {}}>Detail Secondary SM</DetailButton>
         </div>
       </DemoBox>
-      <CodeBlock code={`import { DetailButton } from "inz-ui";
+      <CodeBlock code={`import { DetailButton } from "inz-ui-kit";
 
 <DetailButton variant="primary" size="md" onClick={handleClick}>
   Detail Primary
@@ -110,7 +110,7 @@ const ButtonsDemo = () => {
           <IconButton variant="normal" icon={<PlusIcon size={16} color="var(--color-inz-coolgrey-30)" />} onClick={() => {}} />
         </div>
       </DemoBox>
-      <CodeBlock code={`import { IconButton, EditIcon } from "inz-ui";
+      <CodeBlock code={`import { IconButton, EditIcon } from "inz-ui-kit";
 
 <IconButton
   variant="normal"
@@ -133,7 +133,7 @@ const ButtonsDemo = () => {
           <OptionButton variant="dark" onClick={() => {}}>다크</OptionButton>
         </div>
       </DemoBox>
-      <CodeBlock code={`import { OptionButton } from "inz-ui";
+      <CodeBlock code={`import { OptionButton } from "inz-ui-kit";
 
 <OptionButton variant="copy" onClick={handleClick}>
   복사

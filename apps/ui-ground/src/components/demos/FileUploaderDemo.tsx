@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { FileUploaderCompound, OptionButton, canUploadContent } from "inz-ui";
+import { FileUploaderCompound, OptionButton, canUploadContent } from "inz-ui-kit";
 import Section from "../shared/Section";
 import DemoBox from "../shared/DemoBox";
 import CodeBlock from "../shared/CodeBlock";
@@ -55,7 +55,7 @@ const FileUploaderDemo = () => {
         </div>
       </DemoBox>
 
-      <CodeBlock code={`import { FileUploaderCompound, OptionButton, canUploadContent } from "inz-ui";
+      <CodeBlock code={`import { FileUploaderCompound, OptionButton, canUploadContent } from "inz-ui-kit";
 
 <FileUploaderCompound.Area className="border-dashed border-1 rounded-sm">
   <FileUploaderCompound.Input

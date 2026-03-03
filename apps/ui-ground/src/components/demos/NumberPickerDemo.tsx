@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { NumberPicker } from "inz-ui";
+import { NumberPicker } from "inz-ui-kit";
 import Section from "../shared/Section";
 import DemoBox from "../shared/DemoBox";
 import CodeBlock from "../shared/CodeBlock";
@@ -35,7 +35,7 @@ const NumberPickerDemo = () => {
           <span className="body3 text-inz-text-helper">현재 값: {count}</span>
         </div>
       </DemoBox>
-      <CodeBlock code={`import { NumberPicker } from "inz-ui";
+      <CodeBlock code={`import { NumberPicker } from "inz-ui-kit";
 
 const [count, setCount] = useState(1);
 

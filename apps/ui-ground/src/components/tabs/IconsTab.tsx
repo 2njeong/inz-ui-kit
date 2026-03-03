@@ -1,6 +1,6 @@
 import { useState, useMemo, type ComponentType } from "react";
-import { SearchInput, NumberPicker } from "inz-ui";
-import * as AllIcons from "inz-ui";
+import { SearchInput, NumberPicker } from "inz-ui-kit";
+import * as AllIcons from "inz-ui-kit";
 
 const COLOR_PRESETS = [
   { label: "Default", value: null },
@@ -71,7 +71,7 @@ const IconsTab = () => {
   }, [filtered]);
 
   const handleCopy = (name: string) => {
-    navigator.clipboard.writeText(`import { ${name} } from "inz-ui";`);
+    navigator.clipboard.writeText(`import { ${name} } from "inz-ui-kit";`);
     setCopiedIcon(name);
     setTimeout(() => setCopiedIcon(null), 1500);
   };

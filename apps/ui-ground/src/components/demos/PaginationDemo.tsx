@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { Pagination } from "inz-ui";
+import { Pagination } from "inz-ui-kit";
 import Section from "../shared/Section";
 import DemoBox from "../shared/DemoBox";
 import CodeBlock from "../shared/CodeBlock";
@@ -29,7 +29,7 @@ const PaginationDemo = () => {
           <p className="body4 text-inz-text-helper">현재 페이지: {currentPage}</p>
         </div>
       </DemoBox>
-      <CodeBlock code={`import { Pagination } from "inz-ui";
+      <CodeBlock code={`import { Pagination } from "inz-ui-kit";
 
 <Pagination
   totalCount={100}

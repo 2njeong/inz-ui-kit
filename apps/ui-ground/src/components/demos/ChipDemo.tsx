@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { Chip } from "inz-ui";
+import { Chip } from "inz-ui-kit";
 import Section from "../shared/Section";
 import DemoBox from "../shared/DemoBox";
 import CodeBlock from "../shared/CodeBlock";
@@ -128,7 +128,7 @@ const ChipDemo = () => {
         </div>
       </DemoBox>
 
-      <CodeBlock code={`import { Chip } from "inz-ui";
+      <CodeBlock code={`import { Chip } from "inz-ui-kit";
 
 // Select / Multi-select / Suggestion
 <Chip id="c1" type="select" label="옵션" selected={isSelected} onClick={toggle} />

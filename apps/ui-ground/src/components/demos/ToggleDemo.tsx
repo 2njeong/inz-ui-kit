@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { Toggle } from "inz-ui";
+import { Toggle } from "inz-ui-kit";
 import Section from "../shared/Section";
 import DemoBox from "../shared/DemoBox";
 import CodeBlock from "../shared/CodeBlock";
@@ -34,7 +34,7 @@ const ToggleDemo = () => {
           <Toggle id="t4" label="왼쪽 라벨" checked={toggle1} onChange={(e) => setToggle1(e.target.checked)} labelPosition="left" />
         </div>
       </DemoBox>
-      <CodeBlock code={`import { Toggle } from "inz-ui";
+      <CodeBlock code={`import { Toggle } from "inz-ui-kit";
 
 const [isOn, setIsOn] = useState(false);
 

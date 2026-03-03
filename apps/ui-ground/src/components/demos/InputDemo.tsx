@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { Input, PasswordInput, SearchInput, UnitInput } from "inz-ui";
+import { Input, PasswordInput, SearchInput, UnitInput } from "inz-ui-kit";
 import Section from "../shared/Section";
 import DemoBox from "../shared/DemoBox";
 import CodeBlock from "../shared/CodeBlock";
@@ -74,7 +74,7 @@ const InputDemo = () => {
           />
         </div>
       </DemoBox>
-      <CodeBlock code={`import { Input } from "inz-ui";
+      <CodeBlock code={`import { Input } from "inz-ui-kit";
 
 const [value, setValue] = useState("");
 
@@ -164,7 +164,7 @@ const [value, setValue] = useState("");
           />
         </div>
       </DemoBox>
-      <CodeBlock code={`import { PasswordInput } from "inz-ui";
+      <CodeBlock code={`import { PasswordInput } from "inz-ui-kit";
 
 const [pw, setPw] = useState("");
 const [type, setType] = useState<"password" | "text">("password");
@@ -197,7 +197,7 @@ const [type, setType] = useState<"password" | "text">("password");
           />
         </div>
       </DemoBox>
-      <CodeBlock code={`import { SearchInput } from "inz-ui";
+      <CodeBlock code={`import { SearchInput } from "inz-ui-kit";
 
 <SearchInput
   placeholder="검색어를 입력하세요"
@@ -218,7 +218,7 @@ const [type, setType] = useState<"password" | "text">("password");
           />
         </div>
       </DemoBox>
-      <CodeBlock code={`import { UnitInput } from "inz-ui";
+      <CodeBlock code={`import { UnitInput } from "inz-ui-kit";
 
 <UnitInput
   labelText="금액"

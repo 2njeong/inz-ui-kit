@@ -1,4 +1,4 @@
-import { Badge } from "inz-ui";
+import { Badge } from "inz-ui-kit";
 import Section from "../shared/Section";
 import DemoBox from "../shared/DemoBox";
 import CodeBlock from "../shared/CodeBlock";
@@ -41,7 +41,7 @@ const BadgeDemo = () => {
           <Badge badgeLabel="Size SM" variant="whiteSolid" color="green" size="sm" />
         </div>
       </DemoBox>
-      <CodeBlock code={`import { Badge } from "inz-ui";
+      <CodeBlock code={`import { Badge } from "inz-ui-kit";
 
 <Badge badgeLabel="Success" variant="colorSolid" color="green" />
 <Badge badgeLabel="Warning" variant="colorSolid" color="yellow" />

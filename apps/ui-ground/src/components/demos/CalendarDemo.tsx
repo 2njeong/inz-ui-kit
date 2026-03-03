@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { Calendar, DatePicker } from "inz-ui";
+import { Calendar, DatePicker } from "inz-ui-kit";
 import Section from "../shared/Section";
 import DemoBox from "../shared/DemoBox";
 import CodeBlock from "../shared/CodeBlock";
@@ -66,7 +66,7 @@ const CalendarDemo = () => {
           </p>
         </div>
       </DemoBox>
-      <CodeBlock code={`import { Calendar } from "inz-ui";
+      <CodeBlock code={`import { Calendar } from "inz-ui-kit";
 
 const [date, setDate] = useState<string>();
 
@@ -143,7 +143,7 @@ const [date, setDate] = useState<string>();
           </DatePicker>
         </div>
       </DemoBox>
-      <CodeBlock code={`import { DatePicker, Calendar } from "inz-ui";
+      <CodeBlock code={`import { DatePicker, Calendar } from "inz-ui-kit";
 
 <DatePicker
   labelText="날짜 선택"

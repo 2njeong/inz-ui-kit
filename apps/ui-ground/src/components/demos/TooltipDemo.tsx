@@ -1,4 +1,4 @@
-import { Tooltip, StatusHelpSolidIcon, StandardButton } from "inz-ui";
+import { Tooltip, StatusHelpSolidIcon, StandardButton } from "inz-ui-kit";
 import Section from "../shared/Section";
 import DemoBox from "../shared/DemoBox";
 import CodeBlock from "../shared/CodeBlock";
@@ -58,7 +58,7 @@ const TooltipDemo = () => {
         </div>
       </DemoBox>
 
-      <CodeBlock code={`import { Tooltip, StatusHelpSolidIcon } from "inz-ui";
+      <CodeBlock code={`import { Tooltip, StatusHelpSolidIcon } from "inz-ui-kit";
 
 <Tooltip content="도움말 텍스트" placement="bottom">
   <StatusHelpSolidIcon size={20} color="var(--color-inz-greyscale-60)" />
