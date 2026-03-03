@@ -2,7 +2,7 @@
 description: inz-ui-kit - inz-ui-kit Design System
 alwaysApply: true
 applyTo: "**"
-version: 2.0.8
+version: 0.0.1
 ---
 
 # inz-ui-kit
@@ -104,14 +104,12 @@ For detailed props and usage of each component, read the source file directly.
 |-----------|------|-------------|
 | Label | `src/components/texts/Label.tsx` | 라벨 컴포넌트 |
 | HelpText | `src/components/texts/HelpText.tsx` | 도움말 텍스트 컴포넌트 |
-| InvalidText | `src/components/texts/InvalidText.tsx` | Error message with icon |
 | WordCounter | `src/components/texts/WordCounter.tsx` | 글자 수 카운터 컴포넌트 |
 
 ### Utilities
 | Component | Path | Description |
 |-----------|------|-------------|
 | Indicator | `src/components/loading-indicator/Indicator.tsx` | 로딩 인디케이터 컴포넌트 |
-| FileUploaderCompound | `src/components/fileUpload/FileUploaderCompound.tsx` | File upload compound component |
 
 ---
 
@@ -606,9 +604,4 @@ import { cn } from "inz-ui-kit/utils/cn";
 ---
 
 ## Version History
-- v2.0.8: Calendar `disablePreviousMonth` prop 추가
-- v2.0.7: reset.css added (Tailwind preflight fallback)
-- v2.0.6: Drawer & SearchInput improvements
-- v2.0.5: Pagination onPageChange prop added
-- v2.0.4: Modal footer buttons right-aligned
-- v2.0.0: Tailwind CSS v4 migration (Breaking Change)
+- v0.0.1: 초기 배포 - primary 컬러 팔레트 조정, InvalidText/FileUploaderCompound 제거

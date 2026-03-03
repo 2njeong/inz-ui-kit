@@ -18,9 +18,9 @@ const buttonVariants = cva(
         text: "text-inz-primary-50 hover:text-inz-primary-40 focus-visible:ring-inz-primary-40 active:text-inz-primary-30 disabled:text-inz-disable-text disabled:bg-transparent",
       },
       size: {
-        lg: "h-[52px] px-8 py-3 heading3",
-        md: "h-[48px] px-8 py-[11px] title1",
-        sm: "h-[40px] px-[24px] py-2 title3",
+        lg: "h-[48px] px-[28px] py-3 heading3",
+        md: "h-[40px] px-[24px] py-[10px] title1",
+        sm: "h-[36px] px-[20px] py-2 title3",
       },
       withIcon: {
         true: "",
