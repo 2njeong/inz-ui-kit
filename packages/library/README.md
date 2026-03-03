@@ -9,7 +9,7 @@ inz-ui-kit Design System UI Library
 ### 1. 패키지 설치
 
 ```bash
-npm install inz-ui-kit
+npm install @2njeong/inz-ui-kit
 ```
 
 ### 2. Tailwind CSS 설정 (필수)
@@ -266,7 +266,7 @@ PR 제목: "feat: Enable tree-shaking with preserveModules"
    - `minor:` / `feat:` → Minor 버전 업 (1.3.0 → 1.4.0)
    - `major:` / `BREAKING CHANGE:` → Major 버전 업 (1.3.0 → 2.0.0)
 4. **버전 커밋**: 변경된 버전을 main 브랜치에 자동 커밋
-5. **배포**: npm에 자동 배포
+5. **배포**: GitHub Packages에 자동 배포
 
 ### 일반적인 개발 & 배포 흐름
 

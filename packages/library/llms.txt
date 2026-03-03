@@ -10,14 +10,14 @@ version: 0.0.1
 React component library for inz-ui-kit products, built with TypeScript and Tailwind CSS 4.
 
 - Repository: https://github.com/2njeong/inz-ui-kit
-- Registry: npm (registry.npmjs.org)
+- Registry: GitHub Packages (npm.pkg.github.com)
 
 ## Installation
 
 Requirements: React 19.1+, Tailwind CSS 4.1+
 
 ```bash
-npm install inz-ui-kit
+npm install @2njeong/inz-ui-kit
 ```
 
 CSS configuration (in your main CSS file):
