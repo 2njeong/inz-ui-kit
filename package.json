@@ -1,6 +1,6 @@
 {
   "name": "inz-ui-kit-workspace",
-  "version": "0.0.1",
+  "version": "0.0.0",
   "description": "inz-ui-kit 라이브러리와 프리뷰 페이지",
   "private": true,
   "main": "index.js",

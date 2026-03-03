@@ -1,6 +1,9 @@
 {
-  "name": "inz-ui-kit",
-  "version": "0.0.1",
+  "name": "@2njeong/inz-ui-kit",
+  "version": "0.0.0",
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  },
   "type": "module",
   "main": "./dist/main.cjs",
   "module": "./dist/main.js",
