@@ -6,17 +6,25 @@ inz-ui-kit Design System UI Library
 
 ## 📦 설치
 
-### 1. 패키지 설치
+### 1. GitHub Packages 레지스트리 설정
+
+이 패키지는 GitHub Packages에 배포되어 있으므로, 프로젝트 루트에 `.npmrc` 파일을 생성하세요:
+
+```
+@2njeong:registry=https://npm.pkg.github.com
+```
+
+### 2. 패키지 설치
 
 ```bash
 npm install @2njeong/inz-ui-kit
 ```
 
-### 2. Tailwind CSS 설정 (필수)
+### 3. Tailwind CSS 설정 (필수)
 
 **먼저 Tailwind CSS를 설정해야 합니다!** 아래 섹션의 "Tailwind CSS v4 설정 예시"를 참고하세요.
 
-### 3. 사용 예시
+### 4. 사용 예시
 
 ```tsx
 // 전체 import
