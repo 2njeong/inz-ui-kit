@@ -12,7 +12,12 @@ inz-ui-kit Design System UI Library
 
 ```
 @2njeong:registry=https://npm.pkg.github.com
+//npm.pkg.github.com/:_authToken=YOUR_GITHUB_TOKEN
 ```
+
+- `YOUR_GITHUB_TOKEN`: GitHub Personal Access Token (`read:packages` 권한 필요)
+- 토큰 발급: GitHub → Settings → Developer settings → Personal access tokens → Tokens (classic)
+- **주의**: `.npmrc`에 토큰이 포함되므로 `.gitignore`에 `.npmrc`를 추가하세요
 
 ### 2. 패키지 설치
 
