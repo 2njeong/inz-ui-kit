@@ -33,8 +33,8 @@ npm install @2njeong/inz-ui-kit
 
 ```tsx
 // 전체 import
-import { Badge, Alert, Button } from "inz-ui-kit";
-import "inz-ui-kit/styles";
+import { Badge, Alert, Button } from "@2njeong/inz-ui-kit";
+import "@2njeong/inz-ui-kit/styles";
 
 // Tree-shaking을 통해 필요한 컴포넌트만 번들에 포함됩니다!
 function App() {
@@ -42,7 +42,7 @@ function App() {
 }
 ```
 
-**⚠️ 주의**: `import "inz-ui-kit/styles"`를 사용하기 전에, 반드시 CSS 파일에 `@source "./node_modules/inz-ui-kit/src"`를 추가해야 합니다. 자세한 내용은 아래 "Tailwind CSS v4 설정 예시" 섹션을 참고하세요.
+**⚠️ 주의**: `import "@2njeong/inz-ui-kit/styles"`를 사용하기 전에, 반드시 CSS 파일에 `@source "./node_modules/@2njeong/inz-ui-kit/src"`를 추가해야 합니다. 자세한 내용은 아래 "Tailwind CSS v4 설정 예시" 섹션을 참고하세요.
 
 ## 📋 요구사항
 
@@ -77,12 +77,12 @@ function App() {
 /* node_modules는 기본적으로 스캔에서 제외되므로, 
    라이브러리 경로를 명시적으로 지정해야 합니다.
    이 경로가 없으면 라이브러리 컴포넌트의 스타일이 적용되지 않습니다! */
-@source "./node_modules/inz-ui-kit/src";
+@source "./node_modules/@2njeong/inz-ui-kit/src";
 
 /* 4. 디자인 토큰 / 폰트 / 타이포그래피 CSS */
 /* 라이브러리 내부에는 @import "tailwindcss"가 없으므로, 
    위에서 이미 import한 Tailwind를 사용합니다 */
-@import "inz-ui-kit/styles";
+@import "@2njeong/inz-ui-kit/styles";
 ```
 
 **Vite 설정 예시** (필요한 경우):
@@ -111,8 +111,8 @@ A: 충돌하지 않습니다. 여러 `@source`를 지정하면 모든 경로를 
 
 **문제 해결**:
 
-- 스타일이 적용되지 않는 경우, `@source "./node_modules/inz-ui-kit/src"`가 CSS 파일에 포함되어 있는지, 경로가 정확한지 확인하세요.
-- `node_modules/inz-ui-kit/src` 폴더가 존재하는지 확인하세요.
+- 스타일이 적용되지 않는 경우, `@source "./node_modules/@2njeong/inz-ui-kit/src"`가 CSS 파일에 포함되어 있는지, 경로가 정확한지 확인하세요.
+- `node_modules/@2njeong/inz-ui-kit/src` 폴더가 존재하는지 확인하세요.
 - Tailwind CSS 버전이 4.1 이상인지 확인하세요.
 - 앱에서 직접 사용하는 Tailwind 클래스가 적용되지 않는 경우, `@source "./src"`가 포함되어 있는지 확인하세요.
 
@@ -365,10 +365,10 @@ ls -la dist/
 
 ```tsx
 // Badge만 import → Badge 코드만 번들에 포함!
-import { Badge } from "inz-ui-kit";
+import { Badge } from "@2njeong/inz-ui-kit";
 
 // 여러 컴포넌트 import → 해당 컴포넌트들만 번들에 포함
-import { Badge, Alert, Button } from "inz-ui-kit";
+import { Badge, Alert, Button } from "@2njeong/inz-ui-kit";
 ```
 
 ### 주의사항

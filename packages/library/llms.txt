@@ -16,6 +16,13 @@ React component library for inz-ui-kit products, built with TypeScript and Tailw
 
 Requirements: React 19.1+, Tailwind CSS 4.1+
 
+1. Create `.npmrc` in project root:
+```
+@2njeong:registry=https://npm.pkg.github.com
+//npm.pkg.github.com/:_authToken=YOUR_GITHUB_TOKEN
+```
+
+2. Install:
 ```bash
 npm install @2njeong/inz-ui-kit
 ```
@@ -23,18 +30,18 @@ npm install @2njeong/inz-ui-kit
 CSS configuration (in your main CSS file):
 ```css
 @import "tailwindcss";
-@source "./node_modules/inz-ui-kit/src";
-@import "inz-ui-kit/styles";
+@source "./node_modules/@2njeong/inz-ui-kit/src";
+@import "@2njeong/inz-ui-kit/styles";
 ```
 
-> Note: `inz-ui-kit/styles` includes reset.css (Tailwind preflight fallback), font, colors, z-index, and typography styles.
+> Note: `@2njeong/inz-ui-kit/styles` includes reset.css (Tailwind preflight fallback), font, colors, z-index, and typography styles.
 
 ## Usage
 
 ```tsx
-import { StandardButton, Input, Modal } from "inz-ui-kit";
-import { SearchIcon } from "inz-ui-kit/icons";
-import { cn } from "inz-ui-kit/utils/cn";
+import { StandardButton, Input, Modal } from "@2njeong/inz-ui-kit";
+import { SearchIcon } from "@2njeong/inz-ui-kit/icons";
+import { cn } from "@2njeong/inz-ui-kit/utils/cn";
 ```
 
 ### Key rules
@@ -539,7 +546,7 @@ Toggle 스위치 컴포넌트
 111 SVG icons available as React components.
 
 ```tsx
-import { SearchIcon, CloseIcon, CaretDownIcon } from "inz-ui-kit/icons";
+import { SearchIcon, CloseIcon, CaretDownIcon } from "@2njeong/inz-ui-kit/icons";
 
 <SearchIcon size={24} color="var(--color-inz-text-body)" />
 ```
@@ -581,7 +588,7 @@ Full typography definitions: `src/styles/typography.css`
 Conditional class merging using clsx + tailwind-merge.
 
 ```tsx
-import { cn } from "inz-ui-kit/utils/cn";
+import { cn } from "@2njeong/inz-ui-kit/utils/cn";
 
 <div className={cn("base", isActive && "active")} />
 ```
